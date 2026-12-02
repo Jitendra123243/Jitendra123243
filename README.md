@@ -1,8 +1,7 @@
 # Hi 👋, I'm Jitendra
 
 ## 🚀 About Me
-- Aspiring AI Engineer  ,Embedded AI engineer
-- Learning Python, Machine Learning ,  Edge AI
+Python Backend & Computer Vision Engineer | FastAPI, OpenCV, MediaPipe, SQL | Real-Time Edge AI & DMS | Bengaluru & Hyderabad
 
 ## 🛠 Skills
 - Python  
